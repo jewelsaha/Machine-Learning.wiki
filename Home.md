@@ -22,6 +22,9 @@ Section 2.8:
 Section 2.10:
 > Feature Scaling :
 Always applied to columns, not also cross column.
+
+![Feature scaling](https://github.com/jewelsaha/Machine-Learning/assets/37889218/db254373-316a-4e6d-85ad-58ba4b179616)
+
  
 Mainly 2 types of Feature Scaling
 1. Normalization: 
